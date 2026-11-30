@@ -13,25 +13,43 @@
       "description": "Menyusun rundown besar acara beserta tema dan alur segmen dari pembuka sampai penutup.",
       "notes": "Konsep disetujui pimpinan 14 Nov, tinggal dijabarkan ke rundown detail.",
       "checklist": [
-        { "item": "Draft tema & konsep", "done": true },
-        { "item": "Review panitia inti", "done": true },
-        { "item": "Persetujuan pimpinan", "done": true }
+        {
+          "item": "Draft tema & konsep",
+          "done": true
+        },
+        {
+          "item": "Review panitia inti",
+          "done": true
+        },
+        {
+          "item": "Persetujuan pimpinan",
+          "done": true
+        }
       ]
     },
     {
       "id": "T-02",
-      "title": "Rundown detail + blocking program",
+      "title": "Revisi Rundown",
       "division": "Acara",
-      "pic": "Bagas",
+      "pic": "Bagas (Koor. Acara)",
       "status": "in_progress",
       "priority": "high",
       "deadline": "2026-11-26",
       "description": "Memecah rundown besar jadi per-menit: siapa MC, kapan performer masuk, durasi tiap segmen.",
       "notes": "Blocking performer belum dapat konfirmasi dari dua UKM.",
       "checklist": [
-        { "item": "Rundown per-menit", "done": true },
-        { "item": "Blocking performer", "done": false },
-        { "item": "Koordinasi dengan MC", "done": false }
+        {
+          "item": "Rundown per-menit",
+          "done": true
+        },
+        {
+          "item": "Blocking performer",
+          "done": false
+        },
+        {
+          "item": "Koordinasi dengan MC",
+          "done": false
+        }
       ]
     },
     {
@@ -45,9 +63,18 @@
       "description": "Teaser poster pengumuman acara + 3 konten feed Instagram untuk minggu pertama.",
       "notes": "Impresi teaser 2.1k, lebih tinggi dari target.",
       "checklist": [
-        { "item": "Poster teaser", "done": true },
-        { "item": "Caption + hashtag", "done": true },
-        { "item": "Jadwal posting", "done": true }
+        {
+          "item": "Poster teaser",
+          "done": true
+        },
+        {
+          "item": "Caption + hashtag",
+          "done": true
+        },
+        {
+          "item": "Jadwal posting",
+          "done": true
+        }
       ]
     },
     {
@@ -61,9 +88,18 @@
       "description": "Konten feed minggu kedua dan satu reels BTS persiapan panitia.",
       "notes": "Footage BTS dikumpulkan divisi dokumentasi, edit menyusul.",
       "checklist": [
-        { "item": "Storyboard reels", "done": true },
-        { "item": "Edit reels", "done": false },
-        { "item": "Caption batch 2", "done": false }
+        {
+          "item": "Storyboard reels",
+          "done": true
+        },
+        {
+          "item": "Edit reels",
+          "done": false
+        },
+        {
+          "item": "Caption batch 2",
+          "done": false
+        }
       ]
     },
     {
@@ -77,9 +113,18 @@
       "description": "Mengumpulkan 5 penawaran katering, membandingkan menu, harga per porsi, dan kapasitas.",
       "notes": "Sudah dapat 3 penawaran, 2 vendor lagi di-follow up.",
       "checklist": [
-        { "item": "Daftar vendor", "done": true },
-        { "item": "Minta penawaran harga", "done": true },
-        { "item": "Bandingkan & pilih", "done": false }
+        {
+          "item": "Daftar vendor",
+          "done": true
+        },
+        {
+          "item": "Minta penawaran harga",
+          "done": true
+        },
+        {
+          "item": "Bandingkan & pilih",
+          "done": false
+        }
       ]
     },
     {
@@ -93,8 +138,14 @@
       "description": "Hitung kebutuhan konsumsi rapat + hari-H berdasarkan jumlah rapat per minggu.",
       "notes": "",
       "checklist": [
-        { "item": "Data jumlah rapat/minggu", "done": false },
-        { "item": "Hitung estimasi rupiah", "done": false }
+        {
+          "item": "Data jumlah rapat/minggu",
+          "done": false
+        },
+        {
+          "item": "Hitung estimasi rupiah",
+          "done": false
+        }
       ]
     },
     {
@@ -108,9 +159,18 @@
       "description": "Pengajuan surat izin pemakaian gedung utama ke bagian sarana.",
       "notes": "Surat terbit 12 Nov, arsip di folder dokumen.",
       "checklist": [
-        { "item": "Draft surat", "done": true },
-        { "item": "Tanda tangan pembina", "done": true },
-        { "item": "Arsip surat", "done": true }
+        {
+          "item": "Draft surat",
+          "done": true
+        },
+        {
+          "item": "Tanda tangan pembina",
+          "done": true
+        },
+        {
+          "item": "Arsip surat",
+          "done": true
+        }
       ]
     },
     {
@@ -124,9 +184,18 @@
       "description": "Menentukan posisi jaga pintu masuk/keluar, jalur evakuasi, dan pembagian shift saat hari-H.",
       "notes": "",
       "checklist": [
-        { "item": "Denah lokasi", "done": false },
-        { "item": "Pembagian shift personel", "done": false },
-        { "item": "Briefing ke seluruh divisi", "done": false }
+        {
+          "item": "Denah lokasi",
+          "done": false
+        },
+        {
+          "item": "Pembagian shift personel",
+          "done": false
+        },
+        {
+          "item": "Briefing ke seluruh divisi",
+          "done": false
+        }
       ]
     },
     {
@@ -140,9 +209,18 @@
       "description": "Inventaris kamera, tripod, lighting, dan mic wireless; catat mana yang perlu disewa.",
       "notes": "Mic wireless cuma punya 2 unit, perlu sewa 2 lagi.",
       "checklist": [
-        { "item": "Inventaris alat milik sendiri", "done": true },
-        { "item": "Daftar yang perlu disewa", "done": false },
-        { "item": "Ceklist hari-H", "done": false }
+        {
+          "item": "Inventaris alat milik sendiri",
+          "done": true
+        },
+        {
+          "item": "Daftar yang perlu disewa",
+          "done": false
+        },
+        {
+          "item": "Ceklist hari-H",
+          "done": false
+        }
       ]
     },
     {
@@ -156,40 +234,64 @@
       "description": "Foto + video singkat technical meeting, lalu dipotong jadi konten publikasi.",
       "notes": "",
       "checklist": [
-        { "item": "Siapkan alat", "done": false },
-        { "item": "Upload ke drive divisi", "done": false }
+        {
+          "item": "Siapkan alat",
+          "done": false
+        },
+        {
+          "item": "Upload ke drive divisi",
+          "done": false
+        }
       ]
     },
     {
       "id": "T-11",
-      "title": "Skrip MC & panduan rundown berjalan",
+      "title": "Revisi Text MC",
       "division": "Acara",
-      "pic": "Teh Jiya",
-      "status": "in_progress",
+      "pic": "Jiya & Aurora",
+      "status": "todo",
       "priority": "high",
       "deadline": "2026-12-03",
-      "description": "Menyusun skrip pembuka, transisi antar segmen, dan panduan isyarat waktu bareng Timekeeper (kartu 5/1 menit).",
+      "description": "Revisi naskah/text MC sesuai rundown terbaru.",
       "notes": "Rundown final 24 segmen udah ada di data/rundown.json, tinggal dibikin skrip per segmennya.",
       "checklist": [
-        { "item": "Draft skrip pembuka & sambutan", "done": false },
-        { "item": "Kesepakatan sinyal waktu dengan Timekeeper", "done": false },
-        { "item": "Gladi bersih MC + sound", "done": false }
+        {
+          "item": "Draft skrip pembuka & sambutan",
+          "done": false
+        },
+        {
+          "item": "Kesepakatan sinyal waktu dengan Timekeeper",
+          "done": false
+        },
+        {
+          "item": "Gladi bersih MC + sound",
+          "done": false
+        }
       ]
     },
     {
       "id": "T-12",
-      "title": "Fiksasi konsep & perlengkapan mini-games",
+      "title": "Briefing Mini Games",
       "division": "Acara",
-      "pic": "Kang Akmal",
-      "status": "todo",
+      "pic": "Kang Akmal & Teh Nova",
+      "status": "in_progress",
       "priority": "medium",
       "deadline": "2026-12-03",
-      "description": "Finalisasi konsep mini-games, aturan main, dan daftar perlengkapan sebelum peserta masuk area expo (12:40–12:55 briefing).",
+      "description": "Mini games akan dibrifing langsung sama Koor. Acara dan TopMan SNN.",
       "notes": "Belum dikerjakan sejak diskusi 15 Nov — wajib kelar sebelum H-0.",
       "checklist": [
-        { "item": "Konsep games final + aturan main", "done": false },
-        { "item": "Daftar perlengkapan & pengadaan", "done": false },
-        { "item": "Briefing ke Participant Guide", "done": false }
+        {
+          "item": "Konsep games final + aturan main",
+          "done": false
+        },
+        {
+          "item": "Daftar perlengkapan & pengadaan",
+          "done": false
+        },
+        {
+          "item": "Briefing ke Participant Guide",
+          "done": false
+        }
       ]
     },
     {
@@ -203,9 +305,18 @@
       "description": "Menyiapkan alur cek kehadiran di 2 titik (masuk seminar & masuk expo) — satu master sheet dipegang Humas, plus kertas checklist cadangan (NIM + nama).",
       "notes": "Aturan main udah disepakati; JForm wajib kolom NIM, export final target H-1 sore.",
       "checklist": [
-        { "item": "Master sheet Humas + kolom NIM", "done": true },
-        { "item": "Kertas checklist cadangan offline", "done": false },
-        { "item": "Tutup & export JForm H-1 sore", "done": false }
+        {
+          "item": "Master sheet Humas + kolom NIM",
+          "done": true
+        },
+        {
+          "item": "Kertas checklist cadangan offline",
+          "done": false
+        },
+        {
+          "item": "Tutup & export JForm H-1 sore",
+          "done": false
+        }
       ]
     }
   ]
