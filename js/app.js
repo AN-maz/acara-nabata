@@ -680,6 +680,11 @@ function initReportWalk(host) {
 
   let i = 0;
   async function cycle() {
+    // pause kalau halaman Ruang Kerja lagi gak tampil (user pindah tab)
+    if ($("#view-office").classList.contains("hidden")) {
+      setTimeout(cycle, 1500);
+      return;
+    }
     const w = walkers[i % walkers.length];
     i += 1;
     const p = team.find((t) => t.name === w.dataset.name);
