@@ -114,9 +114,9 @@
       "no": 13,
       "waktu": "10:15 - 10:20",
       "durasi": 5,
-      "kegiatan": "Sambutan Warek",
+      "kegiatan": "Sambutan Wakil Rektor",
       "keterangan": "Wakil Rektor Universitas Teknologi Bandung",
-      "pic": "Warek",
+      "pic": "Wakil Rektor",
       "tempat": ""
     },
     {
@@ -193,8 +193,8 @@
     },
     {
       "no": 22,
-      "waktu": "15:35 - 16:45",
-      "durasi": 70,
+      "waktu": "15:35 - 16:15",
+      "durasi": 40,
       "kegiatan": "Acara Internal & Penghargaan",
       "keterangan": "Pengumuman & Awarding",
       "pic": "MC",
@@ -202,6 +202,15 @@
     },
     {
       "no": 23,
+      "waktu": "16:15 - 16:45",
+      "durasi": 30,
+      "kegiatan": "Sesi Simbolis",
+      "keterangan": "Penyerahan nominasi & sesi simbolis penghargaan",
+      "pic": "MC",
+      "tempat": ""
+    },
+    {
+      "no": 24,
       "waktu": "16:45 - 16:50",
       "durasi": 5,
       "kegiatan": "Foto Bersama",
@@ -210,7 +219,7 @@
       "tempat": ""
     },
     {
-      "no": 24,
+      "no": 25,
       "waktu": "16:50 - 18:00",
       "durasi": 70,
       "kegiatan": "Rapih-rapih",
@@ -219,7 +228,7 @@
       "tempat": "Kampus"
     },
     {
-      "no": 25,
+      "no": 26,
       "waktu": "18:00 - 18:50",
       "durasi": 50,
       "kegiatan": "Evaluasi Panitia",
