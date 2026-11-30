@@ -20,7 +20,11 @@
       </div>
     </div>
     <nav class="tabs" aria-label="Navigasi">
-      <button class="tab active" data-tab="board">
+      <button class="tab active" data-tab="office">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-6 9 6"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/></svg>
+        Ruang Kerja
+      </button>
+      <button class="tab" data-tab="board">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 7v7"/><path d="M12 7v4"/><path d="M16 7v9"/></svg>
         Papan Tugas
       </button>
@@ -35,25 +39,27 @@
     </nav>
   </header>
 
-  <section class="office" id="office" aria-label="Ruang kerja panitia">
-    <div class="office-head">
-      <h2>Ruang Kerja</h2>
-      <p>Lagi pada kerja di divisi masing-masing. Klik salah satu buat lihat jobdesknya — sesekali ada yang nyamperin koordinator buat lapor.</p>
-      <span class="swipe-hint" aria-hidden="true">geser &rarr;</span>
-    </div>
-    <div class="office-view">
-      <div class="office-scroll">
-        <div class="office-scene" id="office-scene"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="stats" id="stats" aria-label="Ringkasan"></section>
-
-  <section class="meetings" id="meetings" aria-label="Jadwal rapat berikutnya"></section>
-
   <main>
-    <section id="view-board" class="view">
+    <section id="view-office" class="view view-office">
+      <section class="office" id="office" aria-label="Ruang kerja panitia">
+        <div class="office-head">
+          <h2>Ruang Kerja</h2>
+          <p>Lagi pada kerja di divisi masing-masing. Klik salah satu buat lihat jobdesknya — sesekali ada yang nyamperin koordinator buat lapor.</p>
+          <span class="swipe-hint" aria-hidden="true">geser &rarr;</span>
+        </div>
+        <div class="office-view">
+          <div class="office-scroll">
+            <div class="office-scene" id="office-scene"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" id="stats" aria-label="Ringkasan"></section>
+
+      <section class="meetings" id="meetings" aria-label="Jadwal rapat berikutnya"></section>
+    </section>
+
+    <section id="view-board" class="view hidden">
       <div class="board" id="board"></div>
     </section>
     <section id="view-attendance" class="view hidden">
