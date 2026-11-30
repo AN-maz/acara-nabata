@@ -9,7 +9,7 @@
       "kegiatan": "Kumpul Panitia",
       "keterangan": "Persiapan & Check-in Panitia",
       "pic": "Seluruh Panitia",
-      "tempat": "Aula gedung B"
+      "tempat": "Aula Gedung B"
     },
     {
       "no": 2,
@@ -41,7 +41,7 @@
     {
       "no": 5,
       "waktu": "09:35 - 09:40",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Nyanyi Nasional & MARS UTB",
       "keterangan": "Menyanyikan lagu bersama",
       "pic": "Koorlap",
@@ -50,69 +50,78 @@
     {
       "no": 6,
       "waktu": "09:40 - 09:45",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Sambutan Ketuplak",
-      "keterangan": "",
-      "pic": "Kang Ahmad",
+      "keterangan": "Kang Ahmad",
+      "pic": "Ketuplak",
       "tempat": ""
     },
     {
       "no": 7,
       "waktu": "09:45 - 09:50",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Sambutan Ketum Oxigen",
-      "keterangan": "",
-      "pic": "Kang Sulastian",
+      "keterangan": "Kang Sulastian",
+      "pic": "Ketum Oxigen",
       "tempat": ""
     },
     {
       "no": 8,
       "waktu": "09:50 - 09:55",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Sambutan Ketum SNN",
-      "keterangan": "",
-      "pic": "Kang Asad",
+      "keterangan": "Kang Asad",
+      "pic": "Ketum SNN",
       "tempat": ""
     },
     {
       "no": 9,
       "waktu": "09:55 - 10:00",
-      "durasi": null,
-      "kegiatan": "Sambutan SBDO",
-      "keterangan": "",
-      "pic": "SBDO",
+      "durasi": 5,
+      "kegiatan": "Sambutan BEM / SBDO",
+      "keterangan": "Perwakilan BEM SBDO",
+      "pic": "BEM SBDO",
       "tempat": ""
     },
     {
       "no": 10,
       "waktu": "10:00 - 10:05",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Sambutan Pembina Oxigen",
-      "keterangan": "",
+      "keterangan": "Pembina Oxigen",
       "pic": "Pembina Oxigen",
       "tempat": ""
     },
     {
       "no": 11,
       "waktu": "10:05 - 10:10",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Sambutan Pembina SNN",
-      "keterangan": "",
+      "keterangan": "Pembina SNN",
       "pic": "Pembina SNN",
       "tempat": ""
     },
     {
       "no": 12,
       "waktu": "10:10 - 10:15",
-      "durasi": null,
+      "durasi": 5,
       "kegiatan": "Sambutan Kemahasiswaan",
-      "keterangan": "",
+      "keterangan": "Perwakilan Kemahasiswaan",
       "pic": "Kemahasiswaan",
       "tempat": ""
     },
     {
       "no": 13,
-      "waktu": "10:15 - 10:25",
+      "waktu": "10:15 - 10:20",
+      "durasi": 5,
+      "kegiatan": "Sambutan Warek",
+      "keterangan": "Wakil Rektor Universitas Teknologi Bandung",
+      "pic": "Warek",
+      "tempat": ""
+    },
+    {
+      "no": 14,
+      "waktu": "10:20 - 10:30",
       "durasi": 10,
       "kegiatan": "Pengarahan ke sesi seminar",
       "keterangan": "Menjelaskan singkat latar belakang diadakan event ini - antara teknologi dan budaya dan menjelaskan kenapa memilih VR MC",
@@ -120,17 +129,17 @@
       "tempat": ""
     },
     {
-      "no": 14,
-      "waktu": "10:25 - 12:15",
+      "no": 15,
+      "waktu": "10:30 - 12:20",
       "durasi": 110,
       "kegiatan": "Seminar VR",
       "keterangan": "Pemateri",
-      "pic": "",
+      "pic": "Pemateri",
       "tempat": ""
     },
     {
-      "no": 15,
-      "waktu": "12:15 - 12:25",
+      "no": 16,
+      "waktu": "12:20 - 12:30",
       "durasi": 10,
       "kegiatan": "Tanya Jawab",
       "keterangan": "Sesi tanya jawab peserta dengan pemateri",
@@ -138,8 +147,8 @@
       "tempat": ""
     },
     {
-      "no": 16,
-      "waktu": "12:25 - 12:30",
+      "no": 17,
+      "waktu": "12:30 - 12:35",
       "durasi": 5,
       "kegiatan": "Penyerahan Sertifikat & Foto",
       "keterangan": "Apresiasi untuk Pemateri Seminar",
@@ -147,8 +156,8 @@
       "tempat": ""
     },
     {
-      "no": 17,
-      "waktu": "12:30 - 12:40",
+      "no": 18,
+      "waktu": "12:35 - 12:45",
       "durasi": 10,
       "kegiatan": "Ice Breaking",
       "keterangan": "Persiapan ISOMA, penjelasan expo",
@@ -156,8 +165,8 @@
       "tempat": ""
     },
     {
-      "no": 18,
-      "waktu": "12:40 - 12:55",
+      "no": 19,
+      "waktu": "12:45 - 13:00",
       "durasi": 15,
       "kegiatan": "Showcase Project / Intro Expo",
       "keterangan": "Memperkenalkan secara singkat project-project yang ada di expo dan Briefing singkat menuju Pameran ke peserta",
@@ -165,8 +174,8 @@
       "tempat": ""
     },
     {
-      "no": 19,
-      "waktu": "12:55 - 13:30",
+      "no": 20,
+      "waktu": "13:00 - 13:35",
       "durasi": 35,
       "kegiatan": "ISOMA",
       "keterangan": "Istirahat, Sholat, Makan",
@@ -174,8 +183,8 @@
       "tempat": "Kampus"
     },
     {
-      "no": 20,
-      "waktu": "13:30 - 15:30",
+      "no": 21,
+      "waktu": "13:35 - 15:35",
       "durasi": 120,
       "kegiatan": "OPEN EXPO / PAMERAN",
       "keterangan": "Segmen 2 (Pameran Karya/Stand)",
@@ -183,8 +192,8 @@
       "tempat": "Aula Gedung B"
     },
     {
-      "no": 21,
-      "waktu": "15:30 - 16:40",
+      "no": 22,
+      "waktu": "15:35 - 16:45",
       "durasi": 70,
       "kegiatan": "Acara Internal & Penghargaan",
       "keterangan": "Pengumuman & Awarding",
@@ -192,8 +201,8 @@
       "tempat": ""
     },
     {
-      "no": 22,
-      "waktu": "16:40 - 16:45",
+      "no": 23,
+      "waktu": "16:45 - 16:50",
       "durasi": 5,
       "kegiatan": "Foto Bersama",
       "keterangan": "Foto Seluruh Peserta & Panitia",
@@ -201,8 +210,8 @@
       "tempat": ""
     },
     {
-      "no": 23,
-      "waktu": "16:45 - 17:55",
+      "no": 24,
+      "waktu": "16:50 - 18:00",
       "durasi": 70,
       "kegiatan": "Rapih-rapih",
       "keterangan": "Clean Up & Packing Perlengkapan",
@@ -210,8 +219,8 @@
       "tempat": "Kampus"
     },
     {
-      "no": 24,
-      "waktu": "17:55 - 18:45",
+      "no": 25,
+      "waktu": "18:00 - 18:50",
       "durasi": 50,
       "kegiatan": "Evaluasi Panitia",
       "keterangan": "Debriefing Panitia",
