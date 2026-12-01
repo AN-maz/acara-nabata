@@ -3,10 +3,10 @@
   "period": "Periode kepanitiaan: Nov 2026 – Feb 2027",
   "tasks": [
     {
-      "id": "T-02",
+      "id": "T-01",
       "title": "Revisi Rundown",
       "division": "Acara",
-      "pic": "Bagas (Koor. Acara)",
+      "pic": "Purwa (Koor. Acara)",
       "status": "in_progress",
       "priority": "high",
       "deadline": "2026-11-26",
@@ -28,15 +28,15 @@
       ]
     },
     {
-      "id": "T-11",
+      "id": "T-02",
       "title": "Revisi Text MC",
       "division": "Acara",
       "pic": "Jiya & Aurora",
-      "status": "todo",
+      "status": "in_progress",
       "priority": "high",
       "deadline": "2026-12-03",
-      "description": "Revisi naskah/text MC sesuai rundown terbaru.",
-      "notes": "Rundown final 24 segmen udah ada di data/rundown.json, tinggal dibikin skrip per segmennya.",
+      "description": "Revisi text MC sesuai rundown terbaru.",
+      "notes": "Penyesuaian text MC di bagian pemateri",
       "checklist": [
         {
           "item": "Draft skrip pembuka & sambutan",
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "id": "T-12",
+      "id": "T-03",
       "title": "Briefing Mini Games",
       "division": "Acara",
       "pic": "Kang Akmal & Teh Nova",
@@ -61,7 +61,7 @@
       "priority": "medium",
       "deadline": "2026-12-03",
       "description": "Mini games akan dibrifing langsung sama Koor. Acara dan TopMan SNN.",
-      "notes": "Belum dikerjakan sejak diskusi 15 Nov — wajib kelar sebelum H-0.",
+      "notes": "Nanti dibrifing pada saat gladi",
       "checklist": [
         {
           "item": "Konsep games final + aturan main",
@@ -76,6 +76,18 @@
           "done": false
         }
       ]
+    },
+    {
+      "id": "T-04",
+      "title": "Registrasi setup",
+      "division": "Acara",
+      "pic": "Teh Silvi & Kang Candra",
+      "status": "todo",
+      "priority": "medium",
+      "deadline": null,
+      "description": "",
+      "notes": "",
+      "checklist": []
     }
   ]
 }
