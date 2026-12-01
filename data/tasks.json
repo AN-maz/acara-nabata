@@ -35,11 +35,19 @@
       "status": "in_progress",
       "priority": "high",
       "deadline": "2026-12-03",
-      "description": "Revisi text MC sesuai rundown terbaru.",
-      "notes": "Penyesuaian text MC di bagian pemateri",
+      "description": "Revisi text MC sesuai rundown terbaru: pengarahan ke sesi seminar (bagian seminar VR) dan segmen Showcase Project / Intro Expo, termasuk penjelasan mekanisme expo untuk SKKM.",
+      "notes": "Mekanisme SKKM: peserta ambil kartu tanda tangan di meja registrasi expo. Kartu ada 12 kolom = 10 ttd tim expo + 1 pilih project terbaik + 1 foto booth. Di expo ada mini games dari SNN (UKM Jepang) dan foto booth.",
       "checklist": [
         {
           "item": "Draft skrip pembuka & sambutan",
+          "done": false
+        },
+        {
+          "item": "Text pengarahan sesi seminar VR",
+          "done": false
+        },
+        {
+          "item": "Text Showcase Project / Intro Expo + mekanisme SKKM expo",
           "done": false
         },
         {
@@ -54,40 +62,82 @@
     },
     {
       "id": "T-03",
-      "title": "Briefing Mini Games",
+      "title": "Participants Guide",
       "division": "Acara",
       "pic": "Kang Akmal & Teh Nova",
       "status": "in_progress",
       "priority": "medium",
       "deadline": "2026-12-03",
-      "description": "Mini games akan dibrifing langsung sama Koor. Acara dan TopMan SNN.",
-      "notes": "Nanti dibrifing pada saat gladi",
+      "description": "Mengatur rencana layout arah peserta di sesi 1 (menggarahkan peserta masuk seminar) dan sesi 2 (mengarahkan peserta ke games dan flow alur masuk ruang stand expo).",
+      "notes": "Dilebur dari tugas PIC games biar tim ini bantu arahin peserta di sesi 1 & 2. Teknis games dibrifing langsung saat gladi sama Koor. Acara dan TopMan SNN.",
       "checklist": [
         {
-          "item": "Konsep games final + aturan main",
+          "item": "Rencana layout arah peserta sesi 1",
           "done": false
         },
         {
-          "item": "Daftar perlengkapan & pengadaan",
+          "item": "Rencana layout flow peserta sesi 2 (games + ruang stand)",
           "done": false
         },
         {
-          "item": "Briefing ke Participant Guide",
+          "item": "Briefing teknis games saat gladi",
+          "done": false
+        },
+        {
+          "item": "Koordinasi dengan Operator & Timekeeper",
           "done": false
         }
       ]
     },
     {
       "id": "T-04",
-      "title": "Registrasi setup",
+      "title": "Registration Check",
       "division": "Acara",
       "pic": "Teh Silvi & Kang Candra",
       "status": "todo",
       "priority": "medium",
+      "deadline": "2026-12-03",
+      "description": "Mengecek kembali format data yang dikirim dari humas untuk persiapan pendataan di sesi seminar dan expo.",
+      "notes": "Pastikan format data konsisten dan siap dipakai sebelum hari-H.",
+      "checklist": [
+        {
+          "item": "Terima data draft dari humas",
+          "done": false
+        },
+        {
+          "item": "Cek format & kelengkapan data",
+          "done": false
+        },
+        {
+          "item": "Finalisasi data untuk pendataan seminar & expo",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-05",
+      "title": "Operator Setup",
+      "division": "Acara",
+      "pic": "(belum ditentukan)",
+      "status": "todo",
+      "priority": "medium",
       "deadline": null,
-      "description": "",
-      "notes": "",
-      "checklist": []
+      "description": "Setup teknis pendukung MC saat gladi: sound/mic, tampilan VR MC, dan perangkat pendukung expo.",
+      "notes": "Di rundown, segmen Showcase Project / Intro Expo PJ-nya MC & Operator — jadi operator perlu siap dari gladi.",
+      "checklist": [
+        {
+          "item": "Setup sound & mic saat gladi",
+          "done": false
+        },
+        {
+          "item": "Setup tampilan VR MC",
+          "done": false
+        },
+        {
+          "item": "Cek perangkat pendukung expo",
+          "done": false
+        }
+      ]
     }
   ]
 }
