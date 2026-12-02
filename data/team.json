@@ -1,5 +1,8 @@
 {
-  "scene": { "width": 760, "height": 470 },
+  "scene": {
+    "width": 760,
+    "height": 470
+  },
   "people": [
     {
       "slug": "andrian",
@@ -56,7 +59,7 @@
     {
       "slug": "akmal",
       "name": "Kang Akmal",
-      "role": "PIC Games",
+      "role": "Participant Guide",
       "division": "Acara",
       "gender": "m",
       "left": 63.8,
@@ -65,15 +68,16 @@
       "sw": 96,
       "sh": 72,
       "jobdesk": [
-        "Siapkan konsep & perlengkapan mini-games",
-        "Jelaskan aturan permainan ke peserta",
-        "Atur jalannya games sebelum peserta masuk area expo"
+        "Arahkan peserta sesi 1 dari meja registrasi ke kursi seminar",
+        "Arahkan peserta sesi 2 ke mini games & masuk ruang stand expo",
+        "Siapkan konsep & perlengkapan mini-games (Akmal & Nova)",
+        "Jadi mic runner pada sesi tanya jawab"
       ]
     },
     {
       "slug": "nova",
       "name": "Kak Nova",
-      "role": "PIC Games",
+      "role": "Participant Guide",
       "division": "Acara",
       "gender": "f",
       "left": 78.3,
@@ -82,9 +86,10 @@
       "sw": 96,
       "sh": 72,
       "jobdesk": [
-        "Siapkan konsep & perlengkapan mini-games",
-        "Jelaskan aturan permainan ke peserta",
-        "Atur jalannya games sebelum peserta masuk area expo"
+        "Arahkan peserta sesi 1 dari meja registrasi ke kursi seminar",
+        "Arahkan peserta sesi 2 ke mini games & masuk ruang stand expo",
+        "Siapkan konsep & perlengkapan mini-games (Akmal & Nova)",
+        "Jadi mic runner pada sesi tanya jawab"
       ]
     },
     {
@@ -190,6 +195,24 @@
         "Putar lagu nasional & MARS UTB dari file offline",
         "Atur sound booth expo biar gak nabrakan audio utama",
         "Standby dekat mixer sepanjang sesi seminar & expo"
+      ]
+    },
+    {
+      "slug": "indar",
+      "name": "Kak Indar",
+      "role": "Participant Guide",
+      "division": "Acara",
+      "gender": "f",
+      "left": 45.0,
+      "bottom": 11,
+      "w": 9.2,
+      "sw": 96,
+      "sh": 72,
+      "jobdesk": [
+        "Arahkan peserta sesi 1 dari meja registrasi ke kursi seminar",
+        "Arahkan peserta sesi 2 ke mini games & masuk ruang stand expo",
+        "Siapkan konsep & perlengkapan mini-games (Akmal & Nova)",
+        "Jadi mic runner pada sesi tanya jawab"
       ]
     }
   ]

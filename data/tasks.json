@@ -64,27 +64,27 @@
       "id": "T-03",
       "title": "Participants Guide",
       "division": "Acara",
-      "pic": "Kang Akmal & Teh Nova",
+      "pic": "Teh Mala, Kang Akmal, Kak Nova, Kak Indar",
       "status": "in_progress",
       "priority": "medium",
       "deadline": "2026-12-03",
-      "description": "Mengatur rencana layout arah peserta di sesi 1 (menggarahkan peserta masuk seminar) dan sesi 2 (mengarahkan peserta ke games dan flow alur masuk ruang stand expo).",
-      "notes": "Dilebur dari tugas PIC games biar tim ini bantu arahin peserta di sesi 1 & 2. Teknis games dibrifing langsung saat gladi sama Koor. Acara dan TopMan SNN.",
+      "description": "Mengarahkan peserta: sesi 1 dari meja registrasi ke kursi seminar; sesi 2 dari registrasi 2 ke mini games dan masuk ruang stand expo. Juga mic runner sesi tanya jawab.",
+      "notes": "PIC Games dilebur ke sini karena dua role ini yang berhadapan langsung dengan peserta. Akmal & Nova tetap yang siapkan konsep + perlengkapan mini games.",
       "checklist": [
         {
-          "item": "Rencana layout arah peserta sesi 1",
+          "item": "Layout alur peserta sesi 1",
           "done": false
         },
         {
-          "item": "Rencana layout flow peserta sesi 2 (games + ruang stand)",
+          "item": "Layout alur peserta sesi 2 (mini games + ruang stand)",
           "done": false
         },
         {
-          "item": "Briefing teknis games saat gladi",
+          "item": "Dokumen mini games 1 halaman",
           "done": false
         },
         {
-          "item": "Koordinasi dengan Operator & Timekeeper",
+          "item": "Mic runner sesi tanya jawab",
           "done": false
         }
       ]
@@ -116,25 +116,303 @@
     },
     {
       "id": "T-05",
-      "title": "Operator Setup",
+      "title": "Sound Operator Setup",
       "division": "Acara",
-      "pic": "(belum ditentukan)",
+      "pic": "Saviq",
       "status": "todo",
       "priority": "medium",
-      "deadline": null,
-      "description": "Setup teknis pendukung MC saat gladi: sound/mic, tampilan VR MC, dan perangkat pendukung expo.",
-      "notes": "Di rundown, segmen Showcase Project / Intro Expo PJ-nya MC & Operator — jadi operator perlu siap dari gladi.",
+      "deadline": "2026-12-04",
+      "description": "Setting mixer & mic (MC, pemateri, tanya jawab), file audio offline (lagu nasional & MARS UTB), dan sound booth expo agar tidak berbenturan dengan audio utama.",
+      "notes": "Standby dekat mixer sepanjang sesi seminar dan expo. Inventaris audio dicek bareng logistik sebelum hari-H.",
       "checklist": [
         {
-          "item": "Setup sound & mic saat gladi",
+          "item": "Cek inventaris audio bareng logistik",
           "done": false
         },
         {
-          "item": "Setup tampilan VR MC",
+          "item": "Siapkan file audio offline",
           "done": false
         },
         {
-          "item": "Cek perangkat pendukung expo",
+          "item": "Setting level per sesi",
+          "done": false
+        },
+        {
+          "item": "Atur sound booth expo",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-06",
+      "title": "Putuskan PIC Slide",
+      "division": "Acara",
+      "pic": "Purwa (Koor. Acara)",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-03",
+      "description": "Menentukan siapa yang memutar slide presentasi selama acara: PIC Segmen (Teh Ansuy) atau Sound Operator (Saviq).",
+      "notes": "Keputusan ini menentukan jobdesk PIC Segmen & Sound Operator. Usulan: PIC Segmen, karena Sound Operator fokus mixer.",
+      "checklist": [
+        {
+          "item": "Putuskan PIC slide",
+          "done": false
+        },
+        {
+          "item": "Sampaikan ke PIC Segmen & Sound Operator",
+          "done": false
+        },
+        {
+          "item": "Sesuaikan jobdesk di dokumen",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-07",
+      "title": "Isi Participant Guide Slot ke-2",
+      "division": "Acara",
+      "pic": "Purwa (Koor. Acara)",
+      "status": "done",
+      "priority": "high",
+      "deadline": "2026-12-03",
+      "description": "Mencari 1 orang untuk slot Participant Guide yang masih kosong (pengarah alur + mic runner).",
+      "notes": "Terisi: Kak Indar masuk Participant Guide (slot ke-2).",
+      "checklist": [
+        {
+          "item": "Tentukan kandidat",
+          "done": false
+        },
+        {
+          "item": "Konfirmasi kesediaan",
+          "done": false
+        },
+        {
+          "item": "Umumkan ke tim",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-08",
+      "title": "Kunci Mekanisme Pendaftaran Hari-H",
+      "division": "Acara",
+      "pic": "Purwa (Koor. Acara)",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-04",
+      "description": "Fiksasi 2 jalur pendaftaran (normal via JForm + walk-in), form walk-in, pembagian meja registrasi, dan batas ambil snackbox.",
+      "notes": "Data kehadiran 2 titik (seminar & expo) = sumber SKKM. Humas pemilik master data.",
+      "checklist": [
+        {
+          "item": "Desain 2 jalur + signage",
+          "done": false
+        },
+        {
+          "item": "Format form walk-in",
+          "done": false
+        },
+        {
+          "item": "Bagi titik personel registrasi",
+          "done": false
+        },
+        {
+          "item": "Minta Humas tutup JForm & export final",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-09",
+      "title": "Usulkan Slot Mini Games ke Rundown",
+      "division": "Acara",
+      "pic": "Purwa (Koor. Acara)",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-03",
+      "description": "Mengusulkan slot mini games ke rundown: main di slot sendiri (13:00-13:30) atau menyatu di open expo.",
+      "notes": "Rundown v2 belum punya slot games eksplisit — tanpa ini games tidak masuk acara.",
+      "checklist": [
+        {
+          "item": "Putuskan slot",
+          "done": false
+        },
+        {
+          "item": "Update rundown",
+          "done": false
+        },
+        {
+          "item": "Sampaikan ke MC & Timekeeper",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-10",
+      "title": "Daftar Cek Lapangan & Data Stand",
+      "division": "Acara",
+      "pic": "Teh Ansuy (PIC Segmen)",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-04",
+      "description": "Membuat daftar cek lapangan 1 halaman (10 stand x meja/listrik/signage/demo + titik panitia) dan mengunci daftar stand final.",
+      "notes": "Alat kerja rolling PIC Segmen. Cross-check kebutuhan stand ke Logistik.",
+      "checklist": [
+        {
+          "item": "Daftar cek 1 halaman",
+          "done": false
+        },
+        {
+          "item": "Kunci daftar stand final",
+          "done": false
+        },
+        {
+          "item": "Cross-check ke Logistik",
+          "done": false
+        },
+        {
+          "item": "Hafal urutan transisi antarsegmen",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-11",
+      "title": "Layout Alur Peserta Sesi 1 & 2",
+      "division": "Acara",
+      "pic": "Teh Mala, Kang Akmal, Kak Nova, Kak Indar",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-04",
+      "description": "Rancang jalur arahan peserta: sesi 1 dari meja registrasi ke kursi; sesi 2 dari registrasi 2 ke mini games dan ruang stand.",
+      "notes": "PIC Games dilebur ke Participant Guide; teknis games dibrifing saat gladi.",
+      "checklist": [
+        {
+          "item": "Layout alur sesi 1",
+          "done": false
+        },
+        {
+          "item": "Layout alur sesi 2",
+          "done": false
+        },
+        {
+          "item": "Koordinasi dengan PIC Segmen & Registration Check",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-12",
+      "title": "Dokumen Mini Games 1 Halaman",
+      "division": "Acara",
+      "pic": "Kang Akmal & Kak Nova",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-04",
+      "description": "Finalisasi konsep mini games: nama game, aturan main, durasi, kapasitas peserta, perlengkapan, dan plan B.",
+      "notes": "Output wajib sebelum gladi. Perlengkapan cross-check dengan Logistik.",
+      "checklist": [
+        {
+          "item": "Nama & aturan game",
+          "done": false
+        },
+        {
+          "item": "Durasi & kapasitas",
+          "done": false
+        },
+        {
+          "item": "Daftar perlengkapan",
+          "done": false
+        },
+        {
+          "item": "Plan B kalau games gagal/di-skip",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-13",
+      "title": "Cetak Rundown & Kartu Isyarat",
+      "division": "Acara",
+      "pic": "Teh Indah (Timekeeper)",
+      "status": "todo",
+      "priority": "medium",
+      "deadline": "2026-12-05",
+      "description": "Menyiapkan alat kerja Timekeeper: rundown final cetak 1 lembar, stopwatch, dan kartu isyarat 5 menit / 1 menit.",
+      "notes": "Konfirmasi kode isyarat bersama MC sebelum gladi.",
+      "checklist": [
+        {
+          "item": "Cetak rundown final",
+          "done": false
+        },
+        {
+          "item": "Siapkan stopwatch",
+          "done": false
+        },
+        {
+          "item": "Buat kartu isyarat",
+          "done": false
+        },
+        {
+          "item": "Sepakati kode isyarat dengan MC",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-14",
+      "title": "Cek Data Humas & 2 Titik Absen",
+      "division": "Acara",
+      "pic": "Kak Silvi & Kak Candra (RegCheck)",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-04",
+      "description": "Menerima data final dari Humas, cek format & kelengkapan (wajib kolom NIM), dan siapkan 2 titik absen (masuk seminar & masuk expo).",
+      "notes": "Satu file, jangan dipisah. Siapkan checklist kertas (NIM + nama) sebagai cadangan offline.",
+      "checklist": [
+        {
+          "item": "Terima data final",
+          "done": false
+        },
+        {
+          "item": "Cek format & kolom NIM",
+          "done": false
+        },
+        {
+          "item": "Siapkan 2 titik absen",
+          "done": false
+        },
+        {
+          "item": "Print checklist cadangan",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "T-15",
+      "title": "Gladi Bersih & Uji Transisi",
+      "division": "Acara",
+      "pic": "Purwa (Koor. Acara)",
+      "status": "todo",
+      "priority": "high",
+      "deadline": "2026-12-05",
+      "description": "Memimpin gladi bersih: uji transisi antarsegmen, posisi tiap PIC, sound, slide, dan alur peserta.",
+      "notes": "Gladi adalah titik terakhir menemukan masalah sebelum hari-H.",
+      "checklist": [
+        {
+          "item": "Jalankan gladi",
+          "done": false
+        },
+        {
+          "item": "Uji transisi",
+          "done": false
+        },
+        {
+          "item": "Cek posisi tiap PIC",
+          "done": false
+        },
+        {
+          "item": "Catat temuan & tindak lanjut",
           "done": false
         }
       ]

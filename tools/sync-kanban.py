@@ -8,7 +8,7 @@ Cara pakai:
 """
 import openpyxl, json, os, sys
 
-XLSX = os.path.expanduser("~/Documents/UKM/oxigen/tabanata/Kanban.xlsx")
+XLSX = os.path.expanduser("~/Documents/UKM/oxigen/tanabata/Kanban.xlsx")
 OUT = os.path.expanduser("~/Documents/dev/acara-nabata/data/tasks.json")
 STATUS_MAP = {
     "to do": "todo", "todo": "todo",
