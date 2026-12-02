@@ -453,6 +453,48 @@ tbody tr { border-bottom: 1px solid rgba(177, 79, 196, 0.18); }
 tbody tr:hover { background: rgba(240, 138, 60, 0.07); }
 tbody td:first-child { font-weight: 700; }
 
+/* ---------- Rundown: band segmen ---------- */
+.rundown-table tbody tr.seg-row td { padding: 0; border-bottom: none; }
+.rundown-table tbody tr.seg-row:hover { background: none; }
+.seg-band {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  margin: 6px 0 2px;
+  border-radius: 12px;
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--seg) 22%, transparent), transparent 70%),
+    rgba(255, 255, 255, 0.02);
+  border-left: 4px solid var(--seg);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--seg) 30%, transparent);
+}
+.seg-tag {
+  flex: none;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1a0b33;
+  background: var(--seg);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.seg-title {
+  font-family: "Montserrat", "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--text);
+}
+.seg-time {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
 tfoot td { font-weight: 800; border-top: 1px solid var(--line-soft); color: var(--text); }
 
 .pct { display: flex; align-items: center; gap: 10px; min-width: 150px; }

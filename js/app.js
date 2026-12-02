@@ -290,6 +290,21 @@ function renderAttendance() {
 }
 
 /* ---------- rundown hari-H ---------- */
+// Segmen dikelompokkan di sini (bukan di Excel) supaya tidak ketimpa tiap sync-rundown.
+// from/to = nomor item rundown yang jadi batas segmen.
+const RUNDOWN_SEGMENTS = [
+  { from: 1, to: 3,  tag: "Persiapan",     title: "Persiapan & Registrasi",  color: "#b18be0" },
+  { from: 4, to: 17, tag: "Segmen 1",      title: "Pembukaan Acara — Penyerahan Sertifikat & Foto", color: "#f08a3c" },
+  { from: 18, to: 20, tag: "Segmen Istirahat", title: "Ice Breaking — ISOMA",  color: "#3ddc97" },
+  { from: 21, to: 21, tag: "Segmen Expo",   title: "Open Expo / Pameran",     color: "#f5d442" },
+  { from: 22, to: 24, tag: "Segmen Internal", title: "Acara Internal & Penghargaan — Foto Bersama", color: "#ff6b6b" },
+  { from: 25, to: 26, tag: "Penutup",       title: "Rapih-rapih — Evaluasi Panitia", color: "#c9b8e8" },
+];
+
+function segmentOf(no) {
+  return RUNDOWN_SEGMENTS.find((s) => no >= s.from && no <= s.to) || null;
+}
+
 function renderRundown() {
   const host = $("#rundown");
   if (!host) return;
@@ -303,21 +318,30 @@ function renderRundown() {
   const awal = (jam[0] || "").split(" - ")[0] || "";
   const akhir = (jam[jam.length - 1] || "").split(" - ").pop() || "";
 
-  host.innerHTML = `
-    <h2>Rundown — ${esc(attendance?.event || "Tanabata To Algorithm")}</h2>
-    <p class="sub">${rundownItems.length} segmen · ${esc(awal)} – ${esc(akhir)} · PIC kosong berarti Koor Acara yang pegang</p>
-    <table>
-      <thead>
-        <tr>
-          <th>No</th><th>Waktu</th><th>Durasi</th><th>Kegiatan</th>
-          <th>Keterangan</th><th>PIC</th><th>Tempat</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${rundownItems
-          .map(
-            (i) => `
-          <tr>
+  // petakan waktu per segmen buat ditampilkan di band
+  const segTimes = {};
+  RUNDOWN_SEGMENTS.forEach((s) => {
+    const items = rundownItems.filter((i) => i.no >= s.from && i.no <= s.to);
+    const j = items.map((i) => i.waktu || "").filter(Boolean);
+    if (j.length) {
+      segTimes[s.from] = `${(j[0] || "").split(" - ")[0]} – ${(j[j.length - 1] || "").split(" - ").pop()}`;
+    }
+  });
+
+  const rows = rundownItems
+    .map((i) => {
+      const seg = segmentOf(i.no);
+      const isSegStart = seg && i.no === seg.from;
+      const band = isSegStart
+        ? `<tr class="seg-row"><td colspan="7"><div class="seg-band" style="--seg:${seg.color}">
+             <span class="seg-tag">${esc(seg.tag)}</span>
+             <span class="seg-title">${esc(seg.title)}</span>
+             ${segTimes[seg.from] ? `<span class="seg-time">${esc(segTimes[seg.from])}</span>` : ""}
+           </div></td></tr>`
+        : "";
+      return (
+        band +
+        `<tr>
             <td>${i.no}</td>
             <td class="muted">${esc(i.waktu || "—")}</td>
             <td>${i.durasi ? `${i.durasi}′` : "—"}</td>
@@ -326,9 +350,21 @@ function renderRundown() {
             <td>${esc(i.pic || "—")}</td>
             <td class="muted">${esc(i.tempat || "—")}</td>
           </tr>`
-          )
-          .join("")}
-      </tbody>
+      );
+    })
+    .join("");
+
+  host.innerHTML = `
+    <h2>Rundown — ${esc(attendance?.event || "Tanabata To Algorithm")}</h2>
+    <p class="sub">${rundownItems.length} item · ${esc(awal)} – ${esc(akhir)} · PIC kosong berarti Koor Acara yang pegang</p>
+    <table class="rundown-table">
+      <thead>
+        <tr>
+          <th>No</th><th>Waktu</th><th>Durasi</th><th>Kegiatan</th>
+          <th>Keterangan</th><th>PIC</th><th>Tempat</th>
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
     </table>`;
 }
 
