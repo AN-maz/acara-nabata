@@ -466,6 +466,7 @@ def main():
         "candra": (192, 57, 43),     # merah
         "mala": (200, 80, 120),      # merah muda
         "saviq": (66, 110, 176),     # biru baja
+        "indar": (80, 200, 210),     # cyan
     }
     props = ["mug", "plant", "none", "mug", "plant", "mug", "none"]
     for i, p in enumerate(team["people"]):
